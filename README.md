@@ -1,207 +1,156 @@
-<!-- ============================================================ -->
-<!--   BATCOMPUTER OS v4.2 // WAYNE ENTERPRISES R&D DOSSIER       -->
-<!-- ============================================================ -->
+<!-- ======================================================================== -->
+<!--  BATCOMPUTER OS v4.5 // WAYNE TECH R&D PROFILE FOR ARYAN BRAHMANE        -->
+<!-- ======================================================================== -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,65:14141f,100:f39c12&height=210&section=header&text=ARYAN%20BRAHMANE&fontColor=F39C12&fontSize=48&fontAlignY=38&desc=BATCOMPUTER%20%E2%80%A2%20AI%20/%20ML%20ARCHITECT%20%E2%80%A2%20BACKEND%20ENGINEER&descSize=15&descAlignY=58&animation=fadeIn" width="100%" alt="Aryan Brahmane Banner" />
+  <img src="assets/bat-hero.svg" width="100%" alt="Aryan Brahmane — Batcomputer OS Header" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=900&color=F39C12&center=true&vCenter=true&width=780&lines=%3E_BATCOMPUTER_OS_v4.2_ONLINE...;%3E_CLEARANCE:_LEVEL-9_//_WAYNE_R%26D;%3E_NODE:_MUMBAI_SECTOR_//_SFIT;%3E_STATUS:_BUILDING_AI_%26_BACKEND_SYSTEMS." alt="Batcomputer Terminal" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=17&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&width=820&lines=%3E_BATCOMPUTER_OS_v4.5_ONLINE_//_NODE:_MUMBAI_(SFIT);%3E_ML_INTERN_%40_L2_AERO_+%7C+_BACKEND_AI_INTERN_%40_FLYRANK;%3E_SIH_2024_NATIONAL_FINALIST_(NSG_DIRECTIVE);%3E_SYSTEMS:_CLINICAL_AI_%E2%80%A2_BILINGUAL_NLP_%E2%80%A2_HYBRID_IR_%E2%80%A2_FASTAPI" alt="Batcomputer Terminal Feed" />
 </div>
-
-<p align="center">
-  <i>"It's not who I am underneath, but what I code that defines me."</i>
-</p>
 
 <div align="center">
   <a href="mailto:aryanbrahmane@gmail.com">
-    <img src="https://img.shields.io/badge/SECURE_COMMS-0D0D12?style=for-the-badge&logo=gmail&logoColor=F39C12" alt="Email" />
+    <img src="https://img.shields.io/badge/SECURE_COMMS-aryanbrahmane%40gmail.com-090C14?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email" />
   </a>
   <a href="https://linkedin.com/in/aryanbrahmane">
-    <img src="https://img.shields.io/badge/WAYNE_NETWORK-0D0D12?style=for-the-badge&logo=linkedin&logoColor=F39C12" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/WAYNE_NETWORK-LinkedIn-090C14?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=aryanbrahmane&label=BAT-SIGNAL+VIEWS&color=F39C12&style=for-the-badge" alt="Profile Views" />
+  <a href="https://github.com/aryanbrahmane?tab=repositories">
+    <img src="https://img.shields.io/badge/PUBLIC_SYSTEMS-10_REPOS-090C14?style=for-the-badge&logo=github&logoColor=10B981" alt="Repositories" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=aryanbrahmane&label=BAT-SIGNAL+VIEWS&color=F59E0B&style=for-the-badge" alt="Profile Views" />
 </div>
 
 <br />
 
+<!-- ========================== 01 & 02 DOSSIER ========================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d12,50:f39c12,100:0d0d12&height=3" width="90%" alt="divider" />
+  <img src="assets/bat-dossier.svg" width="100%" alt="Subject Dossier and Active Field Deployments" />
 </div>
 
 <br />
 
-<table width="100%">
+<!-- ========================== 03 TECH ARSENAL ========================== -->
+<div align="center">
+  <img src="assets/bat-arsenal.svg" width="100%" alt="Wayne Tech Utility Belt" />
+</div>
+
+<br />
+
+<!-- ======================== 04 BENCHMARKS & LAB ======================== -->
+<div align="center">
+  <img src="assets/bat-benchmarks.svg" width="100%" alt="Verified Model & System Benchmarks" />
+</div>
+
+<br />
+
+<!-- ======================= 05 BATCAVE ARCHIVES ========================= -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:07090e,50:f59e0b,100:07090e&height=3" width="95%" alt="divider" />
+  <h2>🗄️ 05 // BATCAVE ARCHIVES — FLAGSHIP DEPLOYMENTS</h2>
+  <sub><i>Click any dossier card to inspect its architecture, benchmarks, and source repository.</i></sub>
+</div>
+
+<br />
+
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🦇 CASE FILE // IDENTITY</h3>
-      <p>
-        Computer Engineering student at <b>SFIT, Mumbai</b> operating at the intersection of
-        <b>AI/ML engineering</b>, <b>scalable backend systems</b>, and <b>technical leadership</b>.
-        I design production APIs, deep-learning pipelines, and high-reliability infrastructure.
-      </p>
-      <ul>
-        <li>🎓 <b>Base of Ops:</b> SFIT, Mumbai (B.E. Computer Engineering)</li>
-        <li>🏆 <b>Distinction:</b> National Finalist, Smart India Hackathon 2024 (NSG Directive)</li>
-        <li>🤝 <b>Command Roles:</b> Head of NSS &bull; Treasurer, CSI &bull; Organizer, HackX 2.0</li>
-      </ul>
+    <td width="50%" align="center">
+      <a href="https://github.com/aryanbrahmane/OpenHealth-AI">
+        <img src="assets/proj-openhealth.svg" width="100%" alt="OpenHealth-AI Flagship Diagnostic PACS" />
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🛰️ ACTIVE DEPLOYMENTS</h3>
-      <ul>
-        <li>
-          <b>Machine Learning Intern</b> &mdash; <i>L2 Aero Private Limited</i><br />
-          <sub>Classified R&amp;D in production machine learning modeling and database engineering.</sub>
-        </li>
-        <br />
-        <li>
-          <b>Backend AI Engineering Intern</b> &mdash; <i>FlyRank AI</i><br />
-          <sub>Architecting scalable backend AI data workflows, containerized APIs, and ML pipelines.</sub>
-        </li>
-      </ul>
-      <br />
-      <details>
-        <summary>⚡ <b>Inspect Batcomputer Kernel Specs</b> <i>(Click to Decrypt)</i></summary>
-        <pre>
-USER       : aryanbrahmane@gotham-node
-CLEARANCE  : Level-9 (AI / Backend Systems)
-SPECIALTY  : Clinical ML, NLP, FastAPI, Docker, Postgres
-UPTIME     : Shipping production code nightly
-        </pre>
-      </details>
+    <td width="50%" align="center">
+      <a href="https://github.com/aryanbrahmane/CivicX">
+        <img src="assets/proj-civicx.svg" width="100%" alt="CivicX Bilingual NLP Framework" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/aryanbrahmane/CrowdPulse">
+        <img src="assets/proj-crowdpulse.svg" width="100%" alt="CrowdPulse YOLOv8 Crowd Monitor" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/aryanbrahmane/CivicFind">
+        <img src="assets/proj-civicfind.svg" width="100%" alt="CivicFind Hybrid IR Search Engine" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/aryanbrahmane/night_shift_handover_232011">
+        <img src="assets/proj-noc.svg" width="100%" alt="Night Shift Handover Telecom NOC" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/aryanbrahmane/RhythmForge">
+        <img src="assets/proj-rhythmforge.svg" width="100%" alt="RhythmForge Text-to-Music AI" />
+      </a>
     </td>
   </tr>
 </table>
 
 <br />
 
+<details>
+  <summary>⚡ <b>Open Complete Engineering Operations Ledger</b> <i>(Backend APIs, Full-Stack &amp; Additional Systems)</i></summary>
+  <br />
+
+| System | Domain &amp; Architecture | Key Technical Highlights | Stack |
+| :--- | :--- | :--- | :--- |
+| [**`todo-api`**](https://github.com/aryanbrahmane/todo-api) | **Backend &amp; Auth Infrastructure** | 4-stage storage evolution (RAM &rarr; SQLite &rarr; Dockerized PostgreSQL &rarr; Supabase JWT Auth), `HTTPBearer` Swagger guard, `429` sliding-window rate limiter, non-root multi-stage container | `FastAPI` `PostgreSQL` `Supabase` `Docker` |
+| [**`OpenHealth-AI`**](https://github.com/aryanbrahmane/OpenHealth-AI) | **Clinical AI &amp; Diagnostic PACS** | 6 systemic Random Forest cohorts (`100%` CKD, `95.6%` Breast FNA) + Brain MRI / Chest X-Ray CV + DICOM windowing + 100% offline medical KB | `React 19` `Flask` `Scikit-Learn` `Docker` |
+| [**`CivicX`**](https://github.com/aryanbrahmane/CivicX) | **Bilingual NLP (`EN + मराठी`)** | Custom Marathi suffix stemmer + 25-locality Mumbai NER + LSA/SBERT agglomerative clustering (`96.4%` paraphrase, `91.3%` zero-shot EN&rarr;MR) | `Python` `NLP` `SQLite` `Streamlit` |
+| [**`CivicFind`**](https://github.com/aryanbrahmane/CivicFind) | **Information Retrieval Engine** | 5 ranking models (VSM, BM25, Shunting-Yard Boolean, SVD LSI, Hybrid + Rocchio feedback) over 174 welfare schemes (`0.958` MRR, `0.815` NDCG@10) | `Python` `NLTK` `SVD` `Flask` |
+| [**`night_shift_handover_232011`**](https://github.com/aryanbrahmane/night_shift_handover_232011) | **Streaming Telecom NOC** | 480 cells &times; 160 sites &times; 576 5-min intervals with incremental checkpoint delta merge (`0.24s` without re-reading full stream) | `Python` `Pytest` `Render` |
+| [**`CrowdPulse`**](https://github.com/aryanbrahmane/CrowdPulse) | **Computer Vision Safety** | Real-time YOLOv8m + CUDA 12 tracking density, velocity, and directional chaos variance inside custom ROI zones | `PyTorch` `YOLOv8` `OpenCV` `Flask` |
+| [**`SyncSpace`**](https://github.com/aryanbrahmane/SyncSpace) | **Full-Stack Collaboration** | Real-time workspace synchronization and full-stack software engineering architecture | `JavaScript` `React` `Node.js` |
+| [**`HyperHop`**](https://github.com/aryanbrahmane/HyperHop) | **2D Game Engine** | Physics loop, procedural obstacle spawning, double-jump mechanics, and score persistence | `Python` `Pygame` |
+
+</details>
+
+<br />
+
+<!-- ======================== 06 GOTHAM TELEMETRY ======================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d12,50:f39c12,100:0d0d12&height=3" width="90%" alt="divider" />
-  <h2>🛠️ UTILITY BELT // TECH ARSENAL</h2>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:07090e,50:f59e0b,100:07090e&height=3" width="95%" alt="divider" />
+  <h2>📡 06 // GOTHAM TELEMETRY — LIVE GITHUB ANALYTICS</h2>
 </div>
 
 <div align="center">
-  <p><b><code>01 // CORE LANGUAGES</code></b></p>
-  <img src="https://img.shields.io/badge/Python-0D0D12?style=for-the-badge&logo=python&logoColor=F39C12" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2F%2FC++-0D0D12?style=for-the-badge&logo=cplusplus&logoColor=F39C12" alt="C/C++" />
-  <img src="https://img.shields.io/badge/JavaScript-0D0D12?style=for-the-badge&logo=javascript&logoColor=F39C12" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-0D0D12?style=for-the-badge&logo=postgresql&logoColor=F39C12" alt="SQL" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aryanbrahmane&bg_color=090C14&color=94A3B8&line=F59E0B&point=F8FAFC&area=true&area_color=F59E0B&hide_border=false&border_color=1E293B&custom_title=WAYNE%20TECH%20COMMIT%20ACTIVITY" width="100%" alt="Commit Activity Graph" />
 </div>
 
 <br />
 
 <div align="center">
-  <p><b><code>02 // NEURAL &amp; MACHINE LEARNING</code></b></p>
-  <img src="https://img.shields.io/badge/PyTorch-0D0D12?style=for-the-badge&logo=pytorch&logoColor=F39C12" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-0D0D12?style=for-the-badge&logo=scikitlearn&logoColor=F39C12" alt="Scikit-Learn" />
-  <img src="https://img.shields.io/badge/Pandas-0D0D12?style=for-the-badge&logo=pandas&logoColor=F39C12" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-0D0D12?style=for-the-badge&logo=numpy&logoColor=F39C12" alt="NumPy" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aryanbrahmane&theme=dark&background=090C14&border=1E293B&stroke=1E293B&ring=F59E0B&fire=F59E0B&currStreakNum=F8FAFC&sideNums=CBD5E1&currStreakLabel=F59E0B&sideLabels=CBD5E1&dates=64748B" width="49%" alt="GitHub Streak Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryanbrahmane&theme=monokai" width="49%" alt="Profile Stats Summary" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryanbrahmane&theme=monokai" width="49%" alt="Top Languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=aryanbrahmane&theme=monokai&utcOffset=5.5" width="49%" alt="Productive Coding Hours IST" />
 </div>
 
 <br />
 
-<div align="center">
-  <p><b><code>03 // BACKEND, AUTH &amp; INFRASTRUCTURE</code></b></p>
-  <img src="https://img.shields.io/badge/FastAPI-0D0D12?style=for-the-badge&logo=fastapi&logoColor=F39C12" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Flask-0D0D12?style=for-the-badge&logo=flask&logoColor=F39C12" alt="Flask" />
-  <img src="https://img.shields.io/badge/Node.js-0D0D12?style=for-the-badge&logo=nodedotjs&logoColor=F39C12" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-0D0D12?style=for-the-badge&logo=postgresql&logoColor=F39C12" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Supabase-0D0D12?style=for-the-badge&logo=supabase&logoColor=F39C12" alt="Supabase" />
-  <img src="https://img.shields.io/badge/MongoDB-0D0D12?style=for-the-badge&logo=mongodb&logoColor=F39C12" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Docker-0D0D12?style=for-the-badge&logo=docker&logoColor=F39C12" alt="Docker" />
-</div>
+<details>
+  <summary>🧭 <b>Decrypt Engineering Philosophy &amp; Leadership Credentials</b></summary>
+
+- **Engineering Principle:** *"Build systems with clean contracts first — whether swapping storage from RAM &rarr; SQLite &rarr; PostgreSQL behind FastAPI, isolating clinical ML normalization from test leaks, or writing deterministic IR evaluation benchmarks."*
+- **SIH 2024 National Finalist (NSG Directive):** Engineered mission-critical systems under national security agency evaluation constraints.
+- **Campus &amp; Community Command:** Leading **NSS** initiatives, managing finances &amp; technical ops as **Treasurer of CSI-SFIT**, and organizing **HackX 2.0**.
+
+</details>
 
 <br />
 
+<!-- ============================ FOOTER ================================= -->
 <div align="center">
-  <p><b><code>04 // INTERFACE &amp; FRONTEND</code></b></p>
-  <img src="https://img.shields.io/badge/React.js-0D0D12?style=for-the-badge&logo=react&logoColor=F39C12" alt="React.js" />
-  <img src="https://img.shields.io/badge/Next.js-0D0D12?style=for-the-badge&logo=nextdotjs&logoColor=F39C12" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Streamlit-0D0D12?style=for-the-badge&logo=streamlit&logoColor=F39C12" alt="Streamlit" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d12,50:f39c12,100:0d0d12&height=3" width="90%" alt="divider" />
-  <h2>🗄️ BATCAVE ARCHIVES // FEATURED MISSIONS</h2>
-</div>
-
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🩺 <a href="https://github.com/aryanbrahmane/OpenHealth-AI">OpenHealth-AI</a> &nbsp;<sub><code>FLAGSHIP</code></sub></h3>
-      <p>
-        High-precision <b>Multi-Disease Clinical Intelligence &amp; Diagnostic PACS</b> integrating calibrated ML
-        classifiers across 6 medical cohorts, Brain MRI &amp; Chest X-Ray radiological triage, precision nutrition
-        scheduling, and a 100% offline clinical knowledge assistant.
-      </p>
-      <code>Python</code> <code>Flask</code> <code>React.js</code> <code>Scikit-Learn</code> <code>Docker</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🎯 <a href="https://github.com/aryanbrahmane/CrowdPulse">CrowdPulse</a></h3>
-      <p>
-        Real-time <b>Smart Crowd Monitoring System</b> analyzing live crowd density streams with automated anomaly
-        alerts served over a high-concurrency REST backend.
-      </p>
-      <br />
-      <code>React.js</code> <code>Python</code> <code>Flask</code> <code>REST APIs</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎵 <a href="https://github.com/aryanbrahmane/RhythmForge">RhythmForge</a></h3>
-      <p>
-        Generative <b>Text-to-Music AI Studio</b> leveraging deep generative audio models to synthesize melodious
-        audio tracks directly from natural-language prompts in minutes.
-      </p>
-      <code>Python</code> <code>MusicGen AI</code> <code>Streamlit</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📊 <a href="https://github.com/aryanbrahmane?tab=repositories">Retain-X</a> &amp; <a href="https://github.com/aryanbrahmane/CivicX">CivicX</a></h3>
-      <p>
-        <b>Retain-X:</b> Full-stack predictive retention analytics dashboard.<br />
-        <b>CivicX:</b> End-to-end NLP framework for automated civic complaint triage and clustering.
-      </p>
-      <code>React.js</code> <code>Flask</code> <code>Firebase</code> <code>NLP</code>
-    </td>
-  </tr>
-</table>
-
-<div align="center">
-  <details>
-    <summary>📂 <b>View More Gotham Operations</b> <i>(CivicFind, todo-api, HyperHop)</i></summary>
-    <br />
-    <a href="https://github.com/aryanbrahmane/CivicFind"><b>CivicFind</b></a> &mdash; Intelligent Information Retrieval for Government Schemes &bull;
-    <a href="https://github.com/aryanbrahmane/todo-api"><b>todo-api</b></a> &mdash; Containerized FastAPI + PostgreSQL + Supabase Auth API &bull;
-    <a href="https://github.com/aryanbrahmane/HyperHop"><b>HyperHop</b></a> &mdash; Fast-paced Python/Pygame Runner
-  </details>
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0d12,50:f39c12,100:0d0d12&height=3" width="90%" alt="divider" />
-  <h2>📡 GOTHAM TELEMETRY // LIVE STATS</h2>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aryanbrahmane&bg_color=0d0d12&color=F39C12&line=F39C12&point=FFFFFF&area=true&area_color=F39C12&hide_border=false&border_color=262626&custom_title=GOTHAM%20COMMIT%20TELEMETRY" width="96%" alt="Contribution Graph" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aryanbrahmane&theme=dark&background=0d0d12&border=262626&stroke=262626&ring=F39C12&fire=F39C12&currStreakNum=FFFFFF&sideNums=E0E0E0&currStreakLabel=F39C12&sideLabels=E0E0E0&dates=888888" width="49%" alt="GitHub Streak" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryanbrahmane&theme=gruvbox" width="48%" alt="Profile Stats" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryanbrahmane&theme=gruvbox" width="48%" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f39c12,35:14141f,100:0a0a0f&height=110&section=footer&text=SESSION%20ENCRYPTED&fontColor=F39C12&fontSize=22&fontAlignY=68" width="100%" alt="Footer Banner" />
-  <sub><code>[ BATCOMPUTER SESSION STANDBY &bull; GOTHAM SECTOR CLEAR ]</code></sub>
+  <img src="assets/bat-footer.svg" width="100%" alt="Batcomputer Session Standby" />
 </div>

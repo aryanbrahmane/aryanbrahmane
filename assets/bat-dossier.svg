@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="100%" role="img" aria-label="Batcomputer Dossier and Active Missions">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090C14"/>
+      <stop offset="100%" stop-color="#101522"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Left Panel: Identity & Leadership -->
+  <rect x="2" y="2" width="584" height="306" rx="12" fill="url(#panelBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="2" y="2" width="584" height="38" rx="12" fill="#0F172A"/>
+  <rect x="2" y="28" width="584" height="12" fill="#0F172A"/>
+  <line x1="2" y1="40" x2="586" y2="40" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="24" cy="21" r="4.5" fill="#F59E0B"/>
+  <text x="38" y="25" class="mono" font-size="12.5" font-weight="700" fill="#F8FAFC" letter-spacing="1.4">01 // CASE FILE: SUBJECT DOSSIER</text>
+  <text x="564" y="25" text-anchor="end" class="mono" font-size="11" fill="#64748B">ID: AB-232</text>
+
+  <text x="26" y="72" class="sans" font-size="14.5" fill="#CBD5E1">
+    <tspan x="26" dy="0">Computer Engineering builder at <tspan font-weight="700" fill="#F8FAFC">SFIT, Mumbai</tspan> bridging</tspan>
+    <tspan x="26" dy="22">calibrated machine learning models with production backend APIs.</tspan>
+  </text>
+
+  <!-- Dossier Key-Value Rows -->
+  <g transform="translate(26, 118)">
+    <rect x="0" y="0" width="536" height="44" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="14" y="18" class="mono" font-size="10.5" fill="#F59E0B">NATIONAL RECOGNITION</text>
+    <text x="14" y="34" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">National Finalist — Smart India Hackathon 2024 (NSG Directive)</text>
+
+    <rect x="0" y="54" width="536" height="44" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="14" y="72" class="mono" font-size="10.5" fill="#38BDF8">COMMAND &amp; LEADERSHIP</text>
+    <text x="14" y="88" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Head of NSS  •  Treasurer, CSI-SFIT  •  Organizer, HackX 2.0</text>
+
+    <rect x="0" y="108" width="536" height="44" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="14" y="126" class="mono" font-size="10.5" fill="#10B981">CORE ARCHITECTURE FOCUS</text>
+    <text x="14" y="142" class="sans" font-size="13.5" font-weight="600" fill="#F1F5F9">Clinical AI/CV  •  NLP Retrieval  •  Containerized FastAPI &amp; Postgres</text>
+  </g>
+
+  <!-- Right Panel: Active Deployments -->
+  <rect x="614" y="2" width="584" height="306" rx="12" fill="url(#panelBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="614" y="2" width="584" height="38" rx="12" fill="#0F172A"/>
+  <rect x="614" y="28" width="584" height="12" fill="#0F172A"/>
+  <line x1="614" y1="40" x2="1198" y2="40" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="636" cy="21" r="4.5" fill="#10B981"/>
+  <text x="650" y="25" class="mono" font-size="12.5" font-weight="700" fill="#F8FAFC" letter-spacing="1.4">02 // ACTIVE FIELD DEPLOYMENTS</text>
+  <text x="1176" y="25" text-anchor="end" class="mono" font-size="11" fill="#10B981">● 2 ACTIVE</text>
+
+  <!-- Mission 1: L2 Aero -->
+  <rect x="638" y="58" width="536" height="104" rx="8" fill="#0B111D" stroke="#F59E0B" stroke-opacity="0.4" stroke-width="1.2"/>
+  <rect x="638" y="58" width="4" height="104" rx="2" fill="#F59E0B"/>
+  <text x="656" y="82" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Machine Learning Intern</text>
+  <rect x="1054" y="67" width="106" height="22" rx="4" fill="#F59E0B" fill-opacity="0.14"/>
+  <text x="1107" y="82" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#FBBF24">CLASSIFIED R&amp;D</text>
+  <text x="656" y="102" class="mono" font-size="12.5" fill="#F59E0B">@ L2 Aero Private Limited</text>
+  <text x="656" y="124" class="sans" font-size="13" fill="#94A3B8">
+    <tspan x="656" dy="0">Engineering production ML training pipelines, feature engineering</tspan>
+    <tspan x="656" dy="18">workflows, and structured database storage systems.</tspan>
+  </text>
+
+  <!-- Mission 2: FlyRank AI -->
+  <rect x="638" y="176" width="536" height="110" rx="8" fill="#0B111D" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.2"/>
+  <rect x="638" y="176" width="4" height="110" rx="2" fill="#38BDF8"/>
+  <text x="656" y="200" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Backend AI Engineering Intern</text>
+  <rect x="1054" y="185" width="106" height="22" rx="4" fill="#38BDF8" fill-opacity="0.14"/>
+  <text x="1107" y="200" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#7DD3FC">PRODUCTION API</text>
+  <text x="656" y="220" class="mono" font-size="12.5" fill="#38BDF8">@ FlyRank AI</text>
+  <text x="656" y="242" class="sans" font-size="13" fill="#94A3B8">
+    <tspan x="656" dy="0">Architecting containerized FastAPI services, PostgreSQL persistence,</tspan>
+    <tspan x="656" dy="18">Supabase JWT auth guards, and scalable backend AI data workflows.</tspan>
+  </text>
+</svg>

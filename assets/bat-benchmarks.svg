@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="Verified Engineering Benchmarks and System Metrics">
+  <defs>
+    <linearGradient id="benchBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090E"/>
+      <stop offset="100%" stop-color="#0F1522"/>
+    </linearGradient>
+    <linearGradient id="amberBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="cyanBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="emeraldBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="316" rx="12" fill="url(#benchBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="38" rx="12" fill="#0F172A"/>
+  <rect x="2" y="28" width="1196" height="12" fill="#0F172A"/>
+  <line x1="2" y1="40" x2="1198" y2="40" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="24" y="25" class="mono" font-size="13" font-weight="700" fill="#F59E0B" letter-spacing="1.6">04 // BATCOMPUTER LAB — VERIFIED MODEL &amp; SYSTEM BENCHMARKS</text>
+  <text x="1174" y="25" text-anchor="end" class="mono" font-size="11" fill="#10B981">OUT-OF-SAMPLE HOLDOUTS</text>
+
+  <!-- Column 1: OpenHealth-AI -->
+  <g transform="translate(22, 56)">
+    <rect x="0" y="0" width="372" height="244" rx="9" fill="#0B111D" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="16" y="25" class="mono" font-size="11.5" font-weight="700" fill="#F59E0B">OPENHEALTH-AI // DIAGNOSTIC SUITE</text>
+    <text x="16" y="42" class="sans" font-size="11.5" fill="#94A3B8">Stratified 20% holdout accuracy across clinical &amp; CV cohorts</text>
+
+    <g transform="translate(16, 62)">
+      <text x="0" y="13" class="mono" font-size="11" fill="#E2E8F0">Chronic Kidney (CKD)</text>
+      <text x="340" y="13" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#FBBF24">100.0%</text>
+      <rect x="0" y="19" width="340" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="19" width="340" height="7" rx="3.5" fill="url(#amberBar)"/>
+
+      <text x="0" y="48" class="mono" font-size="11" fill="#E2E8F0">Breast Cytopathology</text>
+      <text x="340" y="48" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#FBBF24">95.61%</text>
+      <rect x="0" y="54" width="340" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="54" width="325" height="7" rx="3.5" fill="url(#amberBar)"/>
+
+      <text x="0" y="83" class="mono" font-size="11" fill="#E2E8F0">Parkinson's Acoustic</text>
+      <text x="340" y="83" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#FBBF24">92.31%</text>
+      <rect x="0" y="89" width="340" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="89" width="314" height="7" rx="3.5" fill="url(#amberBar)"/>
+
+      <text x="0" y="118" class="mono" font-size="11" fill="#E2E8F0">Chest X-Ray Consolidation</text>
+      <text x="340" y="118" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#38BDF8">91.40%</text>
+      <rect x="0" y="124" width="340" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="124" width="311" height="7" rx="3.5" fill="url(#cyanBar)"/>
+
+      <text x="0" y="153" class="mono" font-size="11" fill="#E2E8F0">Brain MRI (4-Class)</text>
+      <text x="340" y="153" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#38BDF8">88.20%</text>
+      <rect x="0" y="159" width="340" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="159" width="300" height="7" rx="3.5" fill="url(#cyanBar)"/>
+    </g>
+  </g>
+
+  <!-- Column 2: CivicX + CivicFind -->
+  <g transform="translate(414, 56)">
+    <rect x="0" y="0" width="372" height="244" rx="9" fill="#0B111D" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="16" y="25" class="mono" font-size="11.5" font-weight="700" fill="#38BDF8">CIVICX &amp; CIVICFIND // NLP + IR</text>
+    <text x="16" y="42" class="sans" font-size="11.5" fill="#94A3B8">Bilingual EN/मराठी classification &amp; Hybrid BM25+LSI retrieval</text>
+
+    <g transform="translate(16, 62)">
+      <text x="0" y="13" class="mono" font-size="11" fill="#E2E8F0">CivicX Paraphrase Acc</text>
+      <text x="340" y="13" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#7DD3FC">96.4%</text>
+      <rect x="0" y="19" width="340" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="19" width="328" height="7" rx="3.5" fill="url(#cyanBar)"/>
+
+      <text x="0" y="48" class="mono" font-size="11" fill="#E2E8F0">CivicX Zero-Shot (EN→MR)</text>
+      <text x="340" y="48" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#7DD3FC">91.3%</text>
+      <rect x="0" y="54" width="340" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="54" width="310" height="7" rx="3.5" fill="url(#cyanBar)"/>
+
+      <text x="0" y="83" class="mono" font-size="11" fill="#E2E8F0">CivicFind Hybrid MRR</text>
+      <text x="340" y="83" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#34D399">0.958</text>
+      <rect x="0" y="89" width="340" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="89" width="326" height="7" rx="3.5" fill="url(#emeraldBar)"/>
+
+      <text x="0" y="118" class="mono" font-size="11" fill="#E2E8F0">CivicFind NDCG@10</text>
+      <text x="340" y="118" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#34D399">0.815</text>
+      <rect x="0" y="124" width="340" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="124" width="277" height="7" rx="3.5" fill="url(#emeraldBar)"/>
+
+      <text x="0" y="153" class="mono" font-size="11" fill="#E2E8F0">CivicFind MAP (vs 0.648 VSM)</text>
+      <text x="340" y="153" text-anchor="end" class="mono" font-size="11" font-weight="700" fill="#34D399">0.702</text>
+      <rect x="0" y="159" width="340" height="7" rx="3.5" fill="#1E293B"/>
+      <rect x="0" y="159" width="239" height="7" rx="3.5" fill="url(#emeraldBar)"/>
+    </g>
+  </g>
+
+  <!-- Column 3: Backend & Pipeline Systems -->
+  <g transform="translate(806, 56)">
+    <rect x="0" y="0" width="372" height="244" rx="9" fill="#0B111D" stroke="#10B981" stroke-opacity="0.35" stroke-width="1.2"/>
+    <text x="16" y="25" class="mono" font-size="11.5" font-weight="700" fill="#10B981">SYSTEMS &amp; BACKEND TELEMETRY</text>
+    <text x="16" y="42" class="sans" font-size="11.5" fill="#94A3B8">Production streaming, auth, &amp; containerization benchmarks</text>
+
+    <g transform="translate(16, 62)">
+      <rect x="0" y="0" width="164" height="76" rx="7" fill="#111827" stroke="#1E293B"/>
+      <text x="12" y="26" class="mono" font-size="20" font-weight="800" fill="#FBBF24">0.24s</text>
+      <text x="12" y="44" class="mono" font-size="10" fill="#E2E8F0">NOC LATE-DELTA</text>
+      <text x="12" y="60" class="sans" font-size="10.5" fill="#64748B">Checkpoint merge</text>
+
+      <rect x="176" y="0" width="164" height="76" rx="7" fill="#111827" stroke="#1E293B"/>
+      <text x="188" y="26" class="mono" font-size="20" font-weight="800" fill="#38BDF8">480×576</text>
+      <text x="188" y="44" class="mono" font-size="10" fill="#E2E8F0">CELLS × INTERVALS</text>
+      <text x="188" y="60" class="sans" font-size="10.5" fill="#64748B">160-site telemetry</text>
+
+      <rect x="0" y="88" width="164" height="76" rx="7" fill="#111827" stroke="#1E293B"/>
+      <text x="12" y="114" class="mono" font-size="20" font-weight="800" fill="#34D399">174</text>
+      <text x="12" y="132" class="mono" font-size="10" fill="#E2E8F0">SCHEMES INDEXED</text>
+      <text x="12" y="148" class="sans" font-size="10.5" fill="#64748B">5 IR ranking models</text>
+
+      <rect x="176" y="88" width="164" height="76" rx="7" fill="#111827" stroke="#1E293B"/>
+      <text x="188" y="114" class="mono" font-size="20" font-weight="800" fill="#A78BFA">4-STAGE</text>
+      <text x="188" y="132" class="mono" font-size="10" fill="#E2E8F0">API EVOLUTION</text>
+      <text x="188" y="148" class="sans" font-size="10.5" fill="#64748B">RAM→SQLite→PG→JWT</text>
+    </g>
+  </g>
+</svg>

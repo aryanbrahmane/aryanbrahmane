@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="100%" role="img" aria-label="Wayne Tech Utility Belt Tech Arsenal">
+  <defs>
+    <linearGradient id="beltBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="100%" stop-color="#0F1522"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="246" rx="12" fill="url(#beltBg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="38" rx="12" fill="#0F172A"/>
+  <rect x="2" y="28" width="1196" height="12" fill="#0F172A"/>
+  <line x1="2" y1="40" x2="1198" y2="40" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="24" y="25" class="mono" font-size="13" font-weight="700" fill="#F59E0B" letter-spacing="1.6">03 // UTILITY BELT — PRODUCTION TECH ARSENAL</text>
+  <text x="1174" y="25" text-anchor="end" class="mono" font-size="11" fill="#64748B">4 COMPARTMENTS EQUIPPED</text>
+
+  <!-- Compartment 1: Languages -->
+  <g transform="translate(22, 56)">
+    <rect x="0" y="0" width="276" height="174" rx="9" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="24" class="mono" font-size="11" font-weight="700" fill="#F59E0B" letter-spacing="1">01 // LANGUAGES</text>
+    <line x1="16" y1="34" x2="260" y2="34" stroke="#1E293B" stroke-width="1"/>
+
+    <rect x="16" y="48" width="116" height="32" rx="6" fill="#131B2E" stroke="#F59E0B" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="74" y="68" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#F8FAFC">Python</text>
+    <rect x="144" y="48" width="116" height="32" rx="6" fill="#131B2E" stroke="#334155" stroke-width="1"/>
+    <text x="202" y="68" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">C / C++</text>
+
+    <rect x="16" y="90" width="116" height="32" rx="6" fill="#131B2E" stroke="#334155" stroke-width="1"/>
+    <text x="74" y="110" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">JavaScript</text>
+    <rect x="144" y="90" width="116" height="32" rx="6" fill="#131B2E" stroke="#334155" stroke-width="1"/>
+    <text x="202" y="110" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#E2E8F0">SQL</text>
+
+    <text x="16" y="152" class="sans" font-size="11.5" fill="#64748B">Primary runtime: Python 3.12+ &amp; JS</text>
+  </g>
+
+  <!-- Compartment 2: AI / ML / CV / NLP -->
+  <g transform="translate(314, 56)">
+    <rect x="0" y="0" width="286" height="174" rx="9" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="24" class="mono" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="1">02 // AI, CV &amp; NLP</text>
+    <line x1="16" y1="34" x2="270" y2="34" stroke="#1E293B" stroke-width="1"/>
+
+    <rect x="16" y="48" width="121" height="32" rx="6" fill="#131B2E" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="76" y="68" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#F8FAFC">PyTorch</text>
+    <rect x="149" y="48" width="121" height="32" rx="6" fill="#131B2E" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="209" y="68" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#F8FAFC">Scikit-Learn</text>
+
+    <rect x="16" y="90" width="121" height="32" rx="6" fill="#131B2E" stroke="#334155" stroke-width="1"/>
+    <text x="76" y="110" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#E2E8F0">YOLOv8 / CV</text>
+    <rect x="149" y="90" width="121" height="32" rx="6" fill="#131B2E" stroke="#334155" stroke-width="1"/>
+    <text x="209" y="110" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#E2E8F0">Pandas/NumPy</text>
+
+    <rect x="16" y="132" width="254" height="28" rx="5" fill="#0E1729" stroke="#1E293B" stroke-width="1"/>
+    <text x="143" y="150" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">BM25 • TF-IDF • SVD/LSI • MusicGen</text>
+  </g>
+
+  <!-- Compartment 3: Backend, Auth & DB -->
+  <g transform="translate(616, 56)">
+    <rect x="0" y="0" width="296" height="174" rx="9" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="24" class="mono" font-size="11" font-weight="700" fill="#10B981" letter-spacing="1">03 // BACKEND &amp; INFRA</text>
+    <line x1="16" y1="34" x2="280" y2="34" stroke="#1E293B" stroke-width="1"/>
+
+    <rect x="16" y="48" width="126" height="32" rx="6" fill="#131B2E" stroke="#10B981" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="79" y="68" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#F8FAFC">FastAPI</text>
+    <rect x="154" y="48" width="126" height="32" rx="6" fill="#131B2E" stroke="#10B981" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="217" y="68" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#F8FAFC">PostgreSQL</text>
+
+    <rect x="16" y="90" width="126" height="32" rx="6" fill="#131B2E" stroke="#334155" stroke-width="1"/>
+    <text x="79" y="110" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#E2E8F0">Docker Compose</text>
+    <rect x="154" y="90" width="126" height="32" rx="6" fill="#131B2E" stroke="#334155" stroke-width="1"/>
+    <text x="217" y="110" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#E2E8F0">Supabase Auth</text>
+
+    <rect x="16" y="132" width="264" height="28" rx="5" fill="#0E1729" stroke="#1E293B" stroke-width="1"/>
+    <text x="148" y="150" text-anchor="middle" class="mono" font-size="11" fill="#94A3B8">Flask • Node.js • MongoDB • SQLite</text>
+  </g>
+
+  <!-- Compartment 4: Frontend -->
+  <g transform="translate(928, 56)">
+    <rect x="0" y="0" width="250" height="174" rx="9" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="16" y="24" class="mono" font-size="11" font-weight="700" fill="#A78BFA" letter-spacing="1">04 // FRONTEND &amp; UI</text>
+    <line x1="16" y1="34" x2="234" y2="34" stroke="#1E293B" stroke-width="1"/>
+
+    <rect x="16" y="48" width="218" height="32" rx="6" fill="#131B2E" stroke="#A78BFA" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="125" y="68" text-anchor="middle" class="mono" font-size="12.5" font-weight="600" fill="#F8FAFC">React 19 &amp; Next.js</text>
+
+    <rect x="16" y="90" width="104" height="32" rx="6" fill="#131B2E" stroke="#334155" stroke-width="1"/>
+    <text x="68" y="110" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#E2E8F0">Tailwind</text>
+    <rect x="130" y="90" width="104" height="32" rx="6" fill="#131B2E" stroke="#334155" stroke-width="1"/>
+    <text x="182" y="110" text-anchor="middle" class="mono" font-size="12" font-weight="600" fill="#E2E8F0">Streamlit</text>
+
+    <text x="16" y="152" class="sans" font-size="11.5" fill="#64748B">PACS Dashboards &amp; Data Studios</text>
+  </g>
+</svg>

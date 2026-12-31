@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="100%" role="img" aria-label="CivicX Bilingual NLP Project Card">
+  <defs>
+    <linearGradient id="c2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090C14"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="576" height="246" rx="12" fill="url(#c2)" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="2" y="2" width="576" height="6" rx="3" fill="#38BDF8"/>
+
+  <text x="22" y="34" class="mono" font-size="11" font-weight="700" fill="#38BDF8" letter-spacing="1.4">CASE #02 // BILINGUAL NLP ENGINE</text>
+  <rect x="454" y="18" width="104" height="22" rx="5" fill="#38BDF8" fill-opacity="0.16"/>
+  <text x="506" y="33" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#7DD3FC">EN + मराठी</text>
+
+  <text x="22" y="68" class="sans" font-size="24" font-weight="800" fill="#F8FAFC">🧠 CivicX</text>
+  <text x="556" y="66" text-anchor="end" class="mono" font-size="11.5" fill="#38BDF8">OPEN REPO ↗</text>
+
+  <text x="22" y="94" class="sans" font-size="13.5" fill="#CBD5E1">
+    <tspan x="22" dy="0">End-to-end bilingual civic complaint triage &amp; duplicate clustering</tspan>
+    <tspan x="22" dy="19">pipeline with custom Marathi stemmer, gazetteer NER, and auto-SLA reply.</tspan>
+  </text>
+
+  <g transform="translate(22, 132)">
+    <rect x="0" y="0" width="128" height="52" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="12" y="20" class="mono" font-size="15" font-weight="700" fill="#7DD3FC">96.4%</text>
+    <text x="12" y="38" class="mono" font-size="10" fill="#94A3B8">PARAPHRASE ACC</text>
+
+    <rect x="136" y="0" width="128" height="52" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="148" y="20" class="mono" font-size="15" font-weight="700" fill="#7DD3FC">91.3%</text>
+    <text x="148" y="38" class="mono" font-size="10" fill="#94A3B8">EN→MR ZERO-SHOT</text>
+
+    <rect x="272" y="0" width="128" height="52" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="284" y="20" class="mono" font-size="15" font-weight="700" fill="#FBBF24">0.83 F1</text>
+    <text x="284" y="38" class="mono" font-size="10" fill="#94A3B8">DEDUP CLUSTER</text>
+
+    <rect x="408" y="0" width="128" height="52" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="420" y="20" class="mono" font-size="15" font-weight="700" fill="#6EE7B7">4,224</text>
+    <text x="420" y="38" class="mono" font-size="10" fill="#94A3B8">CORPUS ITEMS</text>
+  </g>
+
+  <g transform="translate(22, 202)">
+    <rect x="0" y="0" width="94" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="47" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">TF-IDF/LSA</text>
+    <rect x="102" y="0" width="66" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="135" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">SBERT</text>
+    <rect x="176" y="0" width="94" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="223" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Streamlit</text>
+    <rect x="278" y="0" width="76" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="316" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">SQLite</text>
+    <rect x="362" y="0" width="76" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="400" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Plotly</text>
+  </g>
+</svg>

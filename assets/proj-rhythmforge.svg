@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="100%" role="img" aria-label="RhythmForge AI Music Studio Project Card">
+  <defs>
+    <linearGradient id="c4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090C14"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="576" height="246" rx="12" fill="url(#c4)" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="2" y="2" width="576" height="6" rx="3" fill="#A78BFA"/>
+
+  <text x="22" y="34" class="mono" font-size="11" font-weight="700" fill="#A78BFA" letter-spacing="1.4">CASE #06 // GENERATIVE AUDIO</text>
+  <rect x="444" y="18" width="114" height="22" rx="5" fill="#A78BFA" fill-opacity="0.16"/>
+  <text x="501" y="33" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#DDD6FE">MUSICGEN AI</text>
+
+  <text x="22" y="68" class="sans" font-size="24" font-weight="800" fill="#F8FAFC">🎵 RhythmForge</text>
+  <text x="556" y="66" text-anchor="end" class="mono" font-size="11.5" fill="#A78BFA">OPEN REPO ↗</text>
+
+  <text x="22" y="94" class="sans" font-size="13.5" fill="#CBD5E1">
+    <tspan x="22" dy="0">Text-to-music synthesis platform turning descriptive natural-language</tspan>
+    <tspan x="22" dy="19">prompts into studio-grade audio waveforms with transformer inference.</tspan>
+  </text>
+
+  <g transform="translate(22, 132)">
+    <rect x="0" y="0" width="174" height="52" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="12" y="20" class="mono" font-size="14" font-weight="700" fill="#DDD6FE">TEXT→WAV</text>
+    <text x="12" y="38" class="mono" font-size="10" fill="#94A3B8">PROMPT SYNTHESIS</text>
+
+    <rect x="182" y="0" width="174" height="52" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="194" y="20" class="mono" font-size="14" font-weight="700" fill="#FBBF24">AUDIOGEN</text>
+    <text x="194" y="38" class="mono" font-size="10" fill="#94A3B8">DEEP TRANSFORMER</text>
+
+    <rect x="364" y="0" width="172" height="52" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="376" y="20" class="mono" font-size="14" font-weight="700" fill="#7DD3FC">INTERACTIVE</text>
+    <text x="376" y="38" class="mono" font-size="10" fill="#94A3B8">STREAMLIT STUDIO</text>
+  </g>
+
+  <g transform="translate(22, 202)">
+    <rect x="0" y="0" width="76" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="38" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Python</text>
+    <rect x="84" y="0" width="102" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="135" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">MusicGen AI</text>
+    <rect x="194" y="0" width="84" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="236" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">PyTorch</text>
+    <rect x="286" y="0" width="94" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="333" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Streamlit</text>
+  </g>
+</svg>

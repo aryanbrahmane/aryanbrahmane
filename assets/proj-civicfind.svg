@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 250" width="100%" role="img" aria-label="CivicFind Hybrid Search Engine Card">
+  <defs>
+    <linearGradient id="c5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090C14"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="576" height="246" rx="12" fill="url(#c5)" stroke="#06B6D4" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="2" y="2" width="576" height="6" rx="3" fill="#06B6D4"/>
+
+  <text x="22" y="34" class="mono" font-size="11" font-weight="700" fill="#22D3EE" letter-spacing="1.4">CASE #04 // INFORMATION RETRIEVAL</text>
+  <rect x="444" y="18" width="114" height="22" rx="5" fill="#06B6D4" fill-opacity="0.16"/>
+  <text x="501" y="33" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#67E8F9">5 IR ENGINES</text>
+
+  <text x="22" y="68" class="sans" font-size="24" font-weight="800" fill="#F8FAFC">🔎 CivicFind</text>
+  <text x="556" y="66" text-anchor="end" class="mono" font-size="11.5" fill="#22D3EE">OPEN REPO ↗</text>
+
+  <text x="22" y="94" class="sans" font-size="13.5" fill="#CBD5E1">
+    <tspan x="22" dy="0">Positional inverted-index search engine over 174 welfare schemes</tspan>
+    <tspan x="22" dy="19">combining Okapi BM25, SVD LSI, Boolean RPN, &amp; Rocchio feedback.</tspan>
+  </text>
+
+  <g transform="translate(22, 132)">
+    <rect x="0" y="0" width="128" height="52" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="12" y="20" class="mono" font-size="15" font-weight="700" fill="#67E8F9">0.958</text>
+    <text x="12" y="38" class="mono" font-size="10" fill="#94A3B8">HYBRID MRR</text>
+
+    <rect x="136" y="0" width="128" height="52" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="148" y="20" class="mono" font-size="15" font-weight="700" fill="#67E8F9">0.917</text>
+    <text x="148" y="38" class="mono" font-size="10" fill="#94A3B8">P@1 PRECISION</text>
+
+    <rect x="272" y="0" width="128" height="52" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="284" y="20" class="mono" font-size="15" font-weight="700" fill="#FBBF24">0.815</text>
+    <text x="284" y="38" class="mono" font-size="10" fill="#94A3B8">NDCG@10</text>
+
+    <rect x="408" y="0" width="128" height="52" rx="7" fill="#0B111D" stroke="#1E293B" stroke-width="1"/>
+    <text x="420" y="20" class="mono" font-size="15" font-weight="700" fill="#6EE7B7">0.702</text>
+    <text x="420" y="38" class="mono" font-size="10" fill="#94A3B8">MEAN AP</text>
+  </g>
+
+  <g transform="translate(22, 202)">
+    <rect x="0" y="0" width="96" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="48" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Okapi BM25</text>
+    <rect x="104" y="0" width="84" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="146" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">SVD LSI</text>
+    <rect x="196" y="0" width="76" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="234" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">NLTK</text>
+    <rect x="280" y="0" width="72" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="316" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Flask</text>
+    <rect x="360" y="0" width="92" height="26" rx="5" fill="#131B2E" stroke="#334155"/><text x="406" y="17" text-anchor="middle" class="mono" font-size="11" fill="#E2E8F0">Chart.js</text>
+  </g>
+</svg>

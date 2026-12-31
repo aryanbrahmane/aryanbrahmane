@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="100%" role="img" aria-label="Batcomputer Session Footer">
+  <defs>
+    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#07090E"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <linearGradient id="footLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="2" y="2" width="1196" height="126" rx="12" fill="url(#footGrad)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="60" y="18" width="1080" height="2" fill="url(#footLine)"/>
+  <text x="600" y="58" text-anchor="middle" class="mono" font-size="14" font-weight="700" fill="#F59E0B" letter-spacing="3">[ BATCOMPUTER SESSION ENCRYPTED // STANDBY MODE ]</text>
+  <text x="600" y="86" text-anchor="middle" class="mono" font-size="12" fill="#94A3B8" letter-spacing="1.4">WAYNE TECH R&amp;D  •  GOTHAM SECTOR CLEAR  •  READY FOR NEXT DEPLOYMENT</text>
+</svg>
